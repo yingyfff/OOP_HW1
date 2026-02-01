@@ -1,0 +1,19 @@
+# Executables
+*.exe
+*.out
+*.app
+
+# Build folders
+build/
+bin/
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.txt
+*.log
+
+# Other experiments
+hello.cpp
+Array.cpp
